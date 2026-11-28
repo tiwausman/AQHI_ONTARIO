@@ -64,8 +64,8 @@ AQHI_ONTARIO/
 - Operational validation, additional stations, and external evaluation are needed before public-health use
 
 ### Documentation
-- [Capstone Report](docs/AQHI_Toronto_Capstone_Report.pdf)
-- [Capstone Presentation](docs/AQHI_Toronto_Capstone_Presentation.pptx)
+- [Capstone Report](AQHI_Toronto_Capstone_Report.pdf)
+- [Capstone Presentation](AQHI_Toronto_Capstone_Presentation.pptx)
 
 ### Author
 **Tiwalade Modupe Usman** · Post Graduate Diploma in Artificial Intelligence and Machine Learning · CIMT · 2026
